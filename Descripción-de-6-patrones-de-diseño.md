@@ -4,7 +4,7 @@
 ### **[Factory Method (Método de fabricación)](https://github.com/mayueliza92/PatronesPHP/wiki/Factory-Method)** <br> 
 
 
-**### [Singleton ](https://github.com/mayueliza92/PatronesPHP/wiki/Singleton)**<br>
+### ** [Singleton ](https://github.com/mayueliza92/PatronesPHP/wiki/Singleton)**<br>
 
  
 ### ESTRUCTURALES
