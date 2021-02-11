@@ -8,11 +8,11 @@ BENEFICIOS: * Elimina la necesidad de instanciar de forma explícita los objetos
 INCONVENIENTES.-  Los clientes pueden tener que heredar de la clase Creador simplemente para crear un determinado objeto ProductoConcreto. La herencia está bien cuando el cliente tiene que heredar de todos modos de la clase Creador, pero si no es así estaría introduciendo una nueva vía de futuros cambios.<br> 
 MODELADO:<br>
 ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/modelo.png) <br> 
-CÓDIGO:
-Se crea la interfaz 
+CÓDIGO: <br> 
+Se crea la interfaz  <br> 
  ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo1.png) <br> 
-Crea las clase concreta implementando la interfaz se creó
+Crea las clase concreta implementando la interfaz se creó<br>
   ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo2.png) <br> 
  ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo3.png) <br> 
-Cree una fábrica para generar un objeto de clase concreta basado en información dada. 
+Cree una fábrica para generar un objeto de clase concreta basado en información dada. <br>
  ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo4.png) <br> 
