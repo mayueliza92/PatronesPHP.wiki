@@ -1,9 +1,2 @@
-## INTRODUCCIÓN
-Los patrones han ido tomando cada vez más importancia en la programación orientada a objetos, ya que nos ofrecen soluciones a problemas comunes y cuotidianos a la hora de diseñar una aplicación. Tengamos en cuenta que un patrón de diseño te propone una solución a este tipo de problemas.
-> Es así que esta wiki tratará de la descripción y ejemplos de implementación de algunos patrones de diseño en el lenguaje de programación PHP, estos patrones serán divididos en las siguientes partes: Construcción, estructuración y comportamiento.
-> Los patrones al utilizarlos dependerán del estudio y el nivel de comprensión de cada uno de ellos que hayamos tenido y el poder relacionar un problema que hayamos encontrado con el patrón que mejor se acople a ello.
-## DESARROLLO
-* ¿Qué es PHP?
-* ¿Qué es un patrón de Diseño?
-* Descripción de 6 patrones de diseño
+
 
