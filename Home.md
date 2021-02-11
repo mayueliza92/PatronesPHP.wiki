@@ -1,1 +1,1 @@
-Welcome to the PatronesPHP wiki!
+Patrones de Diseño en PHP, investigación y codido
