@@ -4,5 +4,5 @@ Los patrones han ido tomando cada vez más importancia en la programación orien
 > Los patrones al utilizarlos dependerán del estudio y el nivel de comprensión de cada uno de ellos que hayamos tenido y el poder relacionar un problema que hayamos encontrado con el patrón que mejor se acople a ello.
 ## DESARROLLO
 * [¿QUE ES PHP?](https://github.com/mayueliza92/PatronesPHP.wiki.git)
-* ¿Qué es un patrón de Diseño?
+* [¿Qué es un patrón de diseño?](https://github.com/mayueliza92/PatronesPHP.wiki.git)
 * Descripción de 6 patrones de diseño
