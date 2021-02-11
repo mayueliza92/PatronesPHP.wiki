@@ -7,12 +7,12 @@ BENEFICIOS: * Elimina la necesidad de instanciar de forma explícita los objetos
 * Es fácilmente extensible ya que la arquitectura queda abierta a desarrollos horizontales con nuevas clases que extiendan a la factoría y a la familia de productos. Respondiendo de esta manera al principio SOLID de Open/Close. <br> 
 INCONVENIENTES.-  Los clientes pueden tener que heredar de la clase Creador simplemente para crear un determinado objeto ProductoConcreto. La herencia está bien cuando el cliente tiene que heredar de todos modos de la clase Creador, pero si no es así estaría introduciendo una nueva vía de futuros cambios.<br> 
 MODELADO:<br>
-![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/modelo.png)
+![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/modelo.png) <br> 
 CÓDIGO:
 Se crea la interfaz 
- 
+ ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo1.png) <br> 
 Crea las clase concreta implementando la interfaz se creó
- 
- 
+  ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo2.png) <br> 
+ ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo3.png) <br> 
 Cree una fábrica para generar un objeto de clase concreta basado en información dada. 
- 
+ ![](https://github.com/mayueliza92/PatronesPHP/blob/main/Construccion/FactoryMethod/imagen/codigo4.png) <br> 
