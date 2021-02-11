@@ -2,3 +2,4 @@
 
 PHP además favorece a la conexión entre los servidores y la interfaz de usuario siendo  independiente del navegador, pero sin embargo para que sus páginas PHP funcionen, el servidor donde están alojadas debe soportar PHP.
 
+
